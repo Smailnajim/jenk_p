@@ -12,3 +12,5 @@ describe('App counter', () => {
     expect(button).toHaveTextContent('count is 1')
   })
 })
+//afa09f5b2dba484d8e278f2b07a7daaf
+// user
